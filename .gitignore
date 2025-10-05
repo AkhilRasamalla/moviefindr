@@ -1,0 +1,21 @@
+# node
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Vite / build
+dist/
+build/
+
+# env
+.env
+.env.* 
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# logs / coverage
+coverage/
